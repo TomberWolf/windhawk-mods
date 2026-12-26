@@ -30,8 +30,7 @@ app has the focus, with a color and opacity of your choice and an
 optional blur (uses the Windows transparency effects).
 
 The original window is restored when a rule is removed or the mod is
-disabled. Apps running as administrator can't be changed. Apps listed in
-the settings of version 1.x are imported once.
+disabled. Apps running as administrator can't be changed.
 */
 // ==/WindhawkModReadme==
 
